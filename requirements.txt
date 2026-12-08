@@ -1,4 +1,4 @@
 flask==2.2.2
 werkzeug==2.2.2
-jinja2==3.1.2
+jinja2==3.1.6
 pytest==9.2.0
